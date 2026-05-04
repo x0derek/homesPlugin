@@ -1,0 +1,9 @@
+name: homesPlugin
+version: '${version}'
+
+main: x0derek.homesPlugin.HomesPlugin
+api-version: '1.21'
+load: POSTWORLD
+commands:
+  home:
+    description: Home management command
